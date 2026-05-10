@@ -1,1 +1,1 @@
-menmabahkan foto dokumentasi portofolio
+menambahkan foto dokumentasi portofolio
